@@ -18,4 +18,15 @@ If you wish to use Git, Git must be initialized within the project folder. After
 
 <img width="724" alt="3" src="https://github.com/user-attachments/assets/0bb18637-502e-4196-96cf-c7ae1c3ca22c" />
 
+We support Bitbucket as well. 
+
+# Fourth step
+
+![image](https://github.com/user-attachments/assets/e436437d-69cb-440b-b491-52a6a0c6e87a)
+
+# Fifth step
+
+<img width="957" alt="Screenshot 2025-04-03 at 15 10 44" src="https://github.com/user-attachments/assets/1635c613-6f66-4623-8f3e-fc42bece1770" />
+
+# Sixth step
 
