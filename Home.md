@@ -1,6 +1,6 @@
 Welcome to the fastlane_ui wiki!
 
-* [What Is Fastlane_UI?](what-is-fastlane_ui?)
+* [What Is Fastlane_UI?](https://github.com/lukluca/fastlane_ui/wiki/Home/#what)
 * [What Is Fastlane_UI For?](what-is-fastlane_ui_for?)
 * [What Problem Does Fastlane_UI Solve?](what-problem-does-fastlane_ui-solve?)
 * [How Does Fastlane_UI Accomplish Its Goals?](https://github.com/lukluca/fastlane_ui/wiki/Home/_edit#how)
