@@ -42,7 +42,7 @@ With this step you can configure Jira.
 
 <img width="768" alt="8" src="https://github.com/user-attachments/assets/95c3236e-d2e6-4b60-a450-b7f6dbb76740" />
 
-# Eighth step
+# Eighth step
 
 <img width="768" alt="9" src="https://github.com/user-attachments/assets/c6297fb1-2c42-4838-90c1-10bcc40d737f" />
 
